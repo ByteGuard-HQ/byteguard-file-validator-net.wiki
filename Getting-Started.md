@@ -45,6 +45,15 @@ var isMalwareClean = fileValidator.IsMalwareClean(fileName, fileStream);
 var isValid = fileValidator.IsValidFile(fileName, fileStream);
 ```
 
+> ⚠️ It’s recommended to use any of the `IsValidFile()` functions for comprehensive validation.
+> 
+> `IsValidFile()` performs, in order:
+> 1. Extension validation
+> 2. File size validation
+> 3. Signature (magic-number) validation
+> 4. Optional Open XML / Open Document Format specification conformance validation (for supported types)
+> 5. Optional antimalware scanning with a compatible scanning package
+
 If your configuration is set to throw exception when an invalid file is encountered, you can handle the appropriate exceptions through a `try-catch`.
 
 ```csharp
