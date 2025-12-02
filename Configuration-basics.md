@@ -1,4 +1,4 @@
-Byteguard.FileValidator uses a simple configuration class to configure validation parameters, though with the possibility of using the fluent API configuration builder `FileValidatorConfigurationBuilder`.
+`Byteguard.FileValidator` uses a simple configuration class to configure validation parameters, though with the possibility of using the fluent API configuration builder `FileValidatorConfigurationBuilder`.
 
 ## Manuel instantiation
 Manually instantiating the configuration class is as simple as simply instantiating it with the proper values.
