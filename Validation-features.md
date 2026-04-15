@@ -33,4 +33,4 @@ The table below defines the individual validation mechanisms performed on the fi
 | `.ogv` | ✅ | ✅ | ❌ | ❌ | ✅ |
 | `.ogx` | ✅ | ✅ | ❌ | ❌ | ✅ |
 
-* _Only if an [antimalware scanner](https://github.com/ByteGuard-HQ/byteguard-file-validator-net/wiki/Antimalware-scanners) has been appropriately configured._
+\* _Only if an [antimalware scanner](https://github.com/ByteGuard-HQ/byteguard-file-validator-net/wiki/Antimalware-scanners) has been appropriately configured._
