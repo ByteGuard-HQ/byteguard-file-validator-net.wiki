@@ -1,4 +1,5 @@
-The table below defines the individual validation mechanisms performed on the file types currently supported b ythe file validator.
+The table below defines the individual validation mechanisms performed on the file types currently supported by the file validator.
+
 | File type | File size validation | Signature validation | OpenXML validation | ODF validation | Antimalware scanning |
 |--|--|--|--|--|--|
 | `.jpeg`/`.jpg` | ✅ | ✅ | ❌ | ❌ | ✅ |
@@ -21,3 +22,13 @@ The table below defines the individual validation mechanisms performed on the fi
 | `.mp3` | ✅ | ✅ | ❌ | ❌ | ✅ |
 | `.mp4` | ✅ | ✅ | ❌ | ❌ | ✅ |
 | `.wav` | ✅ | ✅ | ❌ | ❌ | ✅ |
+| `.txt` | ✅ | ❌ | ❌ | ❌ | ✅ |
+| `.csv` | ✅ | ❌ | ❌ | ❌ | ✅ |
+| `.ico` | ✅ | ✅ | ❌ | ❌ | ✅ |
+| `.heic` | ✅ | ✅ | ❌ | ❌ | ✅ |
+| `.gif` | ✅ | ✅ | ❌ | ❌ | ✅ |
+| `.tif`/`.tiff` | ✅ | ✅ | ❌ | ❌ | ✅ |
+| `.ogg` | ✅ | ✅ | ❌ | ❌ | ✅ |
+| `.oga` | ✅ | ✅ | ❌ | ❌ | ✅ |
+| `.ogv` | ✅ | ✅ | ❌ | ❌ | ✅ |
+| `.ogx` | ✅ | ✅ | ❌ | ❌ | ✅ |
