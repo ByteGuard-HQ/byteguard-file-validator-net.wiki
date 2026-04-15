@@ -1,6 +1,6 @@
 The table below defines the individual validation mechanisms performed on the file types currently supported by the file validator.
 
-| File type | File size validation | Signature validation | OpenXML validation | ODF validation | Antimalware scanning |
+| File type | File size validation | Signature validation | OpenXML validation | ODF validation | Antimalware scanning* |
 |--|--|--|--|--|--|
 | `.jpeg`/`.jpg` | ✅ | ✅ | ❌ | ❌ | ✅ |
 | `.jpe` | ✅ | ✅ | ❌ | ❌ | ✅ |
@@ -32,3 +32,5 @@ The table below defines the individual validation mechanisms performed on the fi
 | `.oga` | ✅ | ✅ | ❌ | ❌ | ✅ |
 | `.ogv` | ✅ | ✅ | ❌ | ❌ | ✅ |
 | `.ogx` | ✅ | ✅ | ❌ | ❌ | ✅ |
+
+* _Only if an [antimalware scanner](https://github.com/ByteGuard-HQ/byteguard-file-validator-net/wiki/Antimalware-scanners) has been appropriately configured._
